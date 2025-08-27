@@ -1,0 +1,285 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root {
+      --text-color: #667085;
+      --text-color-subtitulo: #101828;
+      --main-color: #8E2424;
+}
+
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+}
+
+body{
+      width: 100%;
+      height: 100vh;
+}
+
+nav {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      padding: 1rem 0;
+}
+
+.logo-img-text {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 1rem;
+}
+
+.logo {
+      height: 3rem;
+}
+.logo-img-text a {
+      color: #3A404E;
+      font-size: 1.2rem;
+}
+
+.links a {
+      color: var(--text-color);
+      text-decoration: none;
+      margin-right: 2rem;
+      font-size: 1.2rem;
+}
+
+button {
+      padding: 0.8rem 1rem;
+      cursor: pointer;
+      border: none;
+      border-radius: 0.5rem;
+      font-weight: 500;
+      background: none;
+      color: var(--text-color);
+      font-size: 1.1rem;
+}
+
+button#signUp {
+      background-color: var(--main-color);
+      color: #fff
+}
+
+.cabecalho {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      align-content: space-around;
+      padding: 4rem 0;
+      gap: 0.5rem;
+}
+
+.cabecalho span {
+      color: var(--main-color);
+      font-weight: 600;
+      font-size: 1.5rem;
+}
+
+.cabecalho h1{
+      font-size: 2.6rem;
+}
+
+.cabecalho p{
+      display:flex;
+      color: var(--text-color);
+      text-align: center;
+      font-weight: 400;
+      font-size: 1.6rem;
+}
+
+.metricas-container{
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+}
+
+.metricas-container-divs{
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      padding: 5rem;
+}
+
+.metricas-container-divs-titulo{
+      font-weight: 600;
+      font-size: 3rem;
+      color: var(--main-color);
+}
+
+.metricas-container-divs-subtitulo{
+      font-weight: 400;
+      font-size: 1rem;
+      color: var(--text-color-subtitulo);
+}
+
+.metricas-container-divs-paragrafo{
+      font-weight: 400;
+      font-size: 1rem;
+      color: var(--text-color);
+}
+
+.introducao-imagem{
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.8rem;
+}
+
+.introducao-imagem a {
+      color: var(--main-color);
+      width: 7rem;
+      text-align: center;
+      border-radius: 0.4rem;
+      font-size: 1rem;
+      padding: 0.1rem;
+      text-decoration: none;
+      font-weight: 400;
+}
+
+.introducao-imagem span {
+      color: var(--text-color-subtitulo);
+      font-weight: 600;
+      font-size: 2rem;
+}
+
+.introducao-imagem p {
+      color: var(--text-color);
+      font-weight: 400;
+      font-size: 1.2rem;
+}
+
+.introducao-imagem-imagem{
+      padding-top: 2rem;
+      width: 100%;
+      height: auto;
+      padding: 2rem 3rem;
+}
+
+.ofertas {
+      display: flex;
+      flex-direction: column;
+      margin: 5rem 25rem;
+      gap: 2.5rem;
+}
+
+.ofertas-vaga-nome {
+      font-weight: 600;
+      font-size: 1.2rem;
+      color: var(--text-color-subtitulo);
+}
+
+.bordas{
+      margin-top: 2rem;
+      margin-right: 7rem;
+      padding: 2.2rem 1rem 1.5rem 1.3rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-around;
+      gap: 40px 30px;
+      border: 0.5px solid rgba(0, 0, 0, 0.05);
+      border-radius: 10px;
+}
+
+.ofertas-vaga-nome-especifico {
+      font-weight: 600;
+      font-size: 1.2rem;
+      color: var(--text-color-subtitulo);
+}
+
+.informacoes {
+      display: flex;
+      font-weight: 400;
+      font-size: 1rem;
+      color: var(--text-color);
+      gap: 10rem;
+}
+
+.sobre-nos{
+      display:flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      text-align: center;
+}
+
+.sobre-nos span {
+      color: var(--main-color);
+      font-size: 1rem;
+      font-weight: 500;
+}
+
+.sobre-nos div {
+      color: var(--text-color-subtitulo);
+      font-size: 1.8rem;
+      font-weight: 400;
+}
+
+.sobre-nos .avatar-nome {
+      color: var(--text-color-subtitulo);
+      font-weight: 400;
+      font-size: 1.1rem;
+}
+
+.sobre-nos .funcao {
+      color: var(--text-color);
+      font-weight: 400;
+      font-size: 1.2rem;
+}
+
+.rodape {
+      display: flex;
+      margin-top: 2rem;
+      flex-direction: column;
+      text-align: center;
+}
+
+.rodape-formulario {
+ display: flex;
+ flex-direction: column;
+ text-align: center;
+ gap: 10px;
+}
+
+.rodape-formulario .paragrafo-rodape{
+      color: var(--text-color-subtitulo);
+      font-weight: 400;
+      font-size: 2rem;
+}
+
+.rodape-formulario .paragrafo-rodape2{
+      color: var(--text-color);
+      font-weight: 400;
+      font-size: 1.2rem;
+}
+
+#email {
+      border-radius: 9px;
+      box-shadow: none;
+      width: 360px;
+      height: 48px;
+}
+
+#email::placeholder{
+      font-size: 18px;
+      padding: 1.5rem;
+}
+
+.botao-cadastro {
+      background-color: var(--main-color);
+      color: #FFFFFF;
+      font-weight: 400;
+      font-size: 16px;
+      border-radius: 8px;
+}
+
+.marca-dagua{
+      margin-top: 2.3rem;
+      margin-bottom: 2rem;
+      color: var(--text-color);
+      font-weight: 400;
+      font-size: 16px;
+}
